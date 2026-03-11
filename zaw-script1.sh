@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/bash
 # ZIVPN Original Orange UI - Fixed with Link & Edit Feature
 set -euo pipefail
 
